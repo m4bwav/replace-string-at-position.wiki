@@ -1,1 +1,1 @@
-This wiki describes replace-string-at-position 2.0.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/replace-string-at-position/issues).
+This wiki describes replace-string-at-position 2.0.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/replace-string-at-position/issues). On npm: [replace-string-at-position](https://www.npmjs.com/package/replace-string-at-position).
